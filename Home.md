@@ -1,0 +1,5 @@
+Welcome to the gov-lab wiki! This is an experimental zone and things blow up or fail here! This is the intended behaviour however so traveler beware, here lie dragons!
+
+> An important challenge facing policy scientists is to develop theories of human organisation based on realistic assessment of human capabilities and limitations in dealing with a variety of situations that inherently share some or all aspects of a tragedy of the commons. **Empirically validated theories of human organisation will be essential ingredients of a policy science that can inform decisions about the likely consequences of a multitude of ways of organising human activities**. - Elinor Ostrom; Governing the Commons.
+
+With our intent to learn set we can compile and curate resources, games or patterns of many varieties amongst other things that are generally relevant to self-governance.  
