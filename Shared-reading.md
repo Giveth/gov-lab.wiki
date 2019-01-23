@@ -2,6 +2,8 @@
 
 * [Gini Handbook](https://drive.google.com/file/d/0B44XthBdMmN6bGlfdk8zejdSZUU/view) - Quite good reading recommended by Kay, some original content in the last 2/3 pages. Built around Sociocracy and integrates "Open Space Technology" (see law of two feet). 
 
+* [Bun Protocol](https://dna.crisp.se/docs/bun-protocol.html) - Handle requests in a lightweight distributed manner. Also see the cookie protocol! 
+
 <h1> Upstream suggestions </h1>
 
 * [S3 Patterns index](https://patterns.sociocracy30.org) - Seems to be the best integrated and well structured branch of the Sociocratic "well spring". Highly recommended.  
