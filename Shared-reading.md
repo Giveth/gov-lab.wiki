@@ -6,6 +6,8 @@
 
 <h1> Upstream suggestions </h1>
 
+* [Participatory Orgs Taxonomy and Overview](https://github.com/ParticipatoryOrgs/Participatory-Organizations-Overview-and-Taxonomy) - Everyone should read this to get a birds eye view of the beast!
+
 * [S3 Patterns index](https://patterns.sociocracy30.org) - Seems to be the best integrated and well structured branch of the Sociocratic "well spring". Highly recommended.  
 
 * [Triad Working Patterns](https://www.endlesssearch.co.uk/northeon5.htm) - Paired working balanced out with a third person in the group. Seems like a good primary to adapt.
