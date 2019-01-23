@@ -1,6 +1,6 @@
 <h1> Curated list in Process </h1>
 
-* [Gini Handbook](https://drive.google.com/file/d/0B44XthBdMmN6bGlfdk8zejdSZUU/view) - Quite good reading recommended by Kay, some original content in the last 2/3 pages, actually built around Sociocracy. 
+* [Gini Handbook](https://drive.google.com/file/d/0B44XthBdMmN6bGlfdk8zejdSZUU/view) - Quite good reading recommended by Kay, some original content in the last 2/3 pages. Built around Sociocracy and integrates "Open Space Technology" (see law of two feet). 
 
 <h1> Upstream suggestions </h1>
 
