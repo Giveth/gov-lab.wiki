@@ -8,4 +8,4 @@
 
 * [Triad Working Patterns](https://www.endlesssearch.co.uk/northeon5.htm) - Paired working balanced out with a third person in the group. Seems like a good primary to adapt.
 
-*[Ladder of inference](https://www.mindtools.com/pages/article/newTMC_91.htm). Model suggested by Loie, parallels with Ginis decision making ladder
+* [Ladder of inference](https://www.mindtools.com/pages/article/newTMC_91.htm). Model suggested by Loie, parallels with Ginis decision making ladder
