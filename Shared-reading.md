@@ -2,6 +2,6 @@
 
 * [Gini Handbook](https://drive.google.com/file/d/0B44XthBdMmN6bGlfdk8zejdSZUU/view) - Quite good reading recommended by Kay, some original content in the last 2/3 pages, actually built around Sociocracy. 
 
-<h1> Upstream suggestions </h2>
+<h1> Upstream suggestions </h1>
 
 * [S3 Patterns index](https://patterns.sociocracy30.org) - Seems to be the best integrated and well structured branch of the Sociocratic "well spring". Highly recommended.  
