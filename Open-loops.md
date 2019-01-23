@@ -1,1 +1,0 @@
-* Tools section states we are in evaluation period for realtime board. Thats should be updated upon evaluation. 
