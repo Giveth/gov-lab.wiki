@@ -1,4 +1,4 @@
-Welcome to the gov-lab wiki. This is an experimental zone and things blow up or fail here! 
+Welcome to the gov-lab wiki. This is an experimental zone and things [blow up or fail](https://xkcd.com/1428/) here! 
 
 Such behaviour is intended however - so traveler beware, here lie dragons, unicorns and other mythical beasts!
 
