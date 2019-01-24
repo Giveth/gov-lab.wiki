@@ -2,19 +2,22 @@
 
 * [Adopted tools](https://wiki.giveth.io/governance/tools-for-dacs/)
 
-<h1> Online Collaborating </h1>
+# Online Collaboration
 
 * [Realtime Board](https://realtimeboard.com/app/board/o9J_kyBwsS0=/) - Real time sticky notes and doodling. First gov-lab tool candidate in assessment.
 
-<h1> Decision making </h1>
+# Decision making
 
-* [Loomio](https://loomio.org) - A collaborative decision making tool
+* [Loomio](https://loomio.org) - A collaborative decision making tool.  Limited free model. Development is done open-source. Very generous free model. Development is done open-source.
 
-<h1> Budgeting </h1>
+# Budgeting
 
-* [Giveth](https://giveth.io) - Fund delegation application for crypto currency. Primarily used for charitable campaigns in the nature of giving
+* [Giveth](https://giveth.io) - Fund delegation application for crypto currency. Crowdfund your campaign, keep full control, no fees. FLOSS.
 
-* [Cobudget](https://cobudget.co/#/) - Fund delegation aimed at cooperative networks. Fiat based.
+# Honorary Mentions
+We are not using these tools, but because they are awesome, they are included.
+
+* [Cobudget](https://cobudget.co/#/) - Fund delegation aimed at cooperative networks. Fiat based. Limited free model. Development is done open-source.
 
 
 
