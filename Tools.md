@@ -4,6 +4,7 @@
 ## Online Collaboration
 
 * [GitHub & ZenHub](https://zenhub.com) - GitHub becomes a great project management tool with the ZenHub extension.
+* [Figma](https://www.figma.com/file/EZjRSeWcZ92tcLS4IUhyvpOD/Untitled?node-id=0%3A1) - installed on gov-lab server
 * [Realtime Board](https://realtimeboard.com/app/board/o9J_kyBwsS0=/) - Real time sticky notes and doodling. First gov-lab tool candidate in assessment.
 
 ## Decision making
@@ -12,10 +13,10 @@
 
 ## Budgeting
 
-* [Giveth](https://giveth.io) - Fund delegation application for crypto currency. Crowdfund your campaign, keep full control, no fees. FLOSS.
+* [Giveth](https://giveth.io) - Fund delegation application for cryptocurrency. Crowdfund your campaign, keep full control, no fees. FLOSS.
 
 ## Honorary Mentions
 
 We are not using these tools, but because they are awesome, they are included.
 
-* [Cobudget](https://cobudget.co/#/) - Fund delegation aimed at cooperative networks. Fiat based. Limited free model. Development is done open-source.
+* [Co-budget](https://cobudget.co/#/) - Fund delegation aimed at cooperative networks. Fiat-based. Limited free model. Development is done open-source.
