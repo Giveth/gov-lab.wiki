@@ -14,6 +14,8 @@
 
 * [Ladder of inference](https://www.mindtools.com/pages/article/newTMC_91.htm). The model suggested by Loie, parallels with Ginis decision-making ladder
 
+* [The TAO of DAO](https://thetaoofthedao.greaterthan.works/) - DAO stack handbook, recommended by Kay(?)
+
 # Other Resources
 [Digital Library of the Commons](http://dlc.dlib.indiana.edu/dlc)
 
